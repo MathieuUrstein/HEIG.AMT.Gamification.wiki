@@ -1,4 +1,3 @@
-# Rule system
 On this page, you'll see how our rule system works and how to use it.
 
 ## How it works
@@ -31,13 +30,12 @@ We would do the following:
 - First, specify a rule that gives 3 points on the "activity" point scale (let's admit the "activity" scale
 has been created previously) when a comment is created by the user:
 ```
-POST /rules/
+POST /rules/events/
 {
     "name": "3 points given on comment creation",
-    "type": "event",
-    "event_type": "comment_created",
-    "point_scale": "activity",
-    "n_points": "3"
+    "event": "comment created",
+    "pointScale": "activity",
+    "pointsGiven": "3"
 }
 ```
 
@@ -45,11 +43,11 @@ POST /rules/
 created previously and named "Active member". The awarding of the badge will be automatically triggered 
 when the user has 100 points or more on the scale.
 ```
-POST /rules/
+POST /rules/triggers/
 {
     "name": "'active member' badge awarded when 100 points on 'activity' scale",
-    "type": "trigger",
-    "awards": "Active member",
+    "badgeAwarded": "Active member",
+    "pointScale": "activity",
     "limit": "100",
     "context": "above"
 }
