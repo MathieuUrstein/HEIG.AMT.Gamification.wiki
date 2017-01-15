@@ -49,7 +49,7 @@ POST /rules/triggers/
     "badgeAwarded": "Active member",
     "pointScale": "activity",
     "limit": "100",
-    "above": "true"
+    "aboveLimit": "true"
 }
 ```
 
