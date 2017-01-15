@@ -41,7 +41,7 @@ POST /rules/events/
 
 - After that, add another rule to specify when the badge will be awarded. Here, the badge was 
 created previously and named "Active member". The awarding of the badge will be automatically triggered 
-when the user has 100 points or more on the scale.
+when the user has 100 points or above on the scale.
 ```
 POST /rules/triggers/
 {
@@ -49,7 +49,7 @@ POST /rules/triggers/
     "badgeAwarded": "Active member",
     "pointScale": "activity",
     "limit": "100",
-    "context": "above"
+    "above": "true"
 }
 ```
 
