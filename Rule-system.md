@@ -53,4 +53,4 @@ POST /rules/triggers/
 }
 ```
 
-You can find more details about the API [there](/#).
+You can find more details about the API on the /api endpoint when the server is running.
