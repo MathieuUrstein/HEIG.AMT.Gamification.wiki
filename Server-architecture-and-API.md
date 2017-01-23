@@ -1,4 +1,4 @@
-The architecture of the platform is structured as follow:
+The structure of the platform is built using various entities as follow:
 
 ![server entities](https://cloud.githubusercontent.com/assets/2306585/22187960/b83f163c-e10f-11e6-971a-87787066fb82.png)
 
