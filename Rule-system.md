@@ -54,3 +54,7 @@ POST /rules/triggers/
 ```
 
 You can find more details about the API on the /api endpoint when the server is running.
+
+## About trigger rules created
+
+If a trigger rule is created regarding a given point scale, if a given user has enough points on this scale to gain the badge, it will not be awarded at the rule creation but at the next event created for this user.
