@@ -1,6 +1,6 @@
 The architecture of the platform is structured as follow:
 
-![server entities](https://cloud.githubusercontent.com/assets/2306585/22187849/827c03c2-e10d-11e6-9757-ba5bd2444d6a.png)
+![server entities](https://cloud.githubusercontent.com/assets/2306585/22187960/b83f163c-e10f-11e6-971a-87787066fb82.png)
 
 
 The platform handles many objects and entities (badges, point scales, rules, ...), and each one has an id. However, since it could be easier for a gamified application to directly use the name instead of the id (for example badge names since the application has them anyway), it is the name that is used to do CRUD operations (for example, GET `/api/badges/{name}`).
