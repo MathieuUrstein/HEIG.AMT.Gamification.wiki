@@ -1,0 +1,3 @@
+Allmost all the endpoints provided by the gamificaiton platform required authentication. This is done in order to authentify which application is using the API and work with data related to the application. For example, when the application sends a `GET` on `/api/users/`, only the users linked to the current application are returned.
+
+The authentication used to use the endpoints is JWT-based. The various properties used in this context can be edited in the `JWT.properties` in the `resources` folder. If you plan to use the gamification platform, it is strongly advised to change the `SECRET_KEY` value used to sign and verifiy the JWT created.
